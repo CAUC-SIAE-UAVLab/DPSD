@@ -1,0 +1,2 @@
+pubDpsd_pkg
+-DCATKIN_DEVEL_PREFIX=/home/robot/catkin_DPSDpub/devel -DCMAKE_INSTALL_PREFIX=/home/robot/catkin_DPSDpub/install -G Unix Makefiles
